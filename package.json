@@ -10,7 +10,7 @@
     "postinstall": "nuxt prepare"
   },
   "devDependencies": {
-    "@nuxt/devtools": "^1.7.0",
+    "@nuxt/devtools": "^1.7.1",
     "@vueuse/nuxt": "^11.3.0",
     "nuxt": "^3.21.11",
     "sass": "^1.108.2",
